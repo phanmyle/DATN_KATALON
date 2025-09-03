@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Description: Kiểm tra mở form thêm mới kỳ thi từ trang danh sách&#xd;
+Steps:&#xd;
+&#xd;
+Login với tài khoản có quyền thêm kỳ thi&#xd;
+&#xd;
+Click menu “Kỳ thi” → “Danh sách kỳ thi”&#xd;
+&#xd;
+Click nút + Thêm mới</description>
+   <name>Exam Management</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>ae7c1481-a849-4e7d-b3f0-7f34a9c0e308</testCaseGuid>
+</TestCaseEntity>
